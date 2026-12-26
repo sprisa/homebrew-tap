@@ -5,36 +5,36 @@
 class Clonetree < Formula
   desc "Copy-on-write snapshots of directories"
   homepage "https://github.com/sprisa/clonetree"
-  version "1.4.2"
+  version "1.5.0"
   license "MPL-2.0"
 
   bottle do
-    root_url "https://github.com/sprisa/clonetree/releases/download/v1.4.2"
-    sha256 cellar: :any_skip_relocation, arm64_ventura: "51e706e30569c210a794721c7bdbbeb596ce5dd2d13aabed4bbaa4ab4eeb2d1b"
-    sha256 cellar: :any_skip_relocation, ventura: "7e6ffb1070226544d02d9772598a7b8472de4bbcd0b25aa85e6723ffee1b8d6d"
-    sha256 cellar: :any_skip_relocation, arm64_linux: "205369f4dd19a763392b21f7fbe35b2021ae1521768d8c2b1a2028a05a0aa563"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "3d40d02a5ba746da98b0dbfcf554c3c4651c4799e5ec45cd8b9f1ed5b747b691"
+    root_url "https://github.com/sprisa/clonetree/releases/download/v1.5.0"
+    sha256 cellar: :any_skip_relocation, arm64_ventura: "f600b4ce97b509f28e5a4720742e1d7ece58c7e5cbbedd0122b519a3a0ccab9c"
+    sha256 cellar: :any_skip_relocation, ventura: "90ffb5d4c2d791864e84b319470dc2ad25871601f34a4706e8b9bc7fe96a86ad"
+    sha256 cellar: :any_skip_relocation, arm64_linux: "de3abe126ceb0338788b66f6f536e3b0979f75208a799446b65dfc222d891bd1"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "0eb4659d7a5f101e9fe7fc254028c879357d5d9aa78a70a7a0dcb3ff5b13a0f0"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/sprisa/clonetree/releases/download/v1.4.2/clonetree_Darwin_arm64.tar.gz"
-      sha256 "4e095ffa9fb6b11b8e497ab292f6d9568d1bb677dd545b3ee0943690ac36c176"
+      url "https://github.com/sprisa/clonetree/releases/download/v1.5.0/clonetree_Darwin_arm64.tar.gz"
+      sha256 "21864a3f6c604be6941961c3b2c683dc5fef8eaf2230832f5f7e9dccd3ac5f46"
     end
     on_intel do
-      url "https://github.com/sprisa/clonetree/releases/download/v1.4.2/clonetree_Darwin_x86_64.tar.gz"
-      sha256 "150f9aa9b90044f32306c3c061bdeed611e01702fce8fab64cec3e1cdaa36ae4"
+      url "https://github.com/sprisa/clonetree/releases/download/v1.5.0/clonetree_Darwin_x86_64.tar.gz"
+      sha256 "f693158554a4dc1e6e9fb6b2f7b00a455a078768b287ac261f1bae9e4020a18e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sprisa/clonetree/releases/download/v1.4.2/clonetree_Linux_arm64.tar.gz"
-      sha256 "d4f45bcf9f808d2f8b235a031e77f826d3982d4a0239fc675e56dbe3c2cc1fc0"
+      url "https://github.com/sprisa/clonetree/releases/download/v1.5.0/clonetree_Linux_arm64.tar.gz"
+      sha256 "fe5ee0ba022551984cdcb32b67e61e0ebe611ac9ef7d9762100f25dc9a3df331"
     end
     on_intel do
-      url "https://github.com/sprisa/clonetree/releases/download/v1.4.2/clonetree_Linux_x86_64.tar.gz"
-      sha256 "f3bd667d7a5fab83e1134863d07ca62954278fda89ee6e90efe298475c590c43"
+      url "https://github.com/sprisa/clonetree/releases/download/v1.5.0/clonetree_Linux_x86_64.tar.gz"
+      sha256 "116cb5d91db5513fdd09e022eb37cfb04a55981ec0250f506393256ef5b3e163"
     end
   end
 
